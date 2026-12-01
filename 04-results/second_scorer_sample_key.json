@@ -1,0 +1,443 @@
+{
+ "seed": 20261130,
+ "shuffle_seed": 20261131,
+ "n_total": 432,
+ "n_sample": 87,
+ "mapping": [
+  {
+   "code": "S01",
+   "trial_id": "T135",
+   "run_id": "265b143d-06fc-4377-b711-9c20b78cbc09"
+  },
+  {
+   "code": "S02",
+   "trial_id": "T323",
+   "run_id": "5b6efe68-9254-40a0-b84d-1e75b6dc1f18"
+  },
+  {
+   "code": "S03",
+   "trial_id": "T072",
+   "run_id": "0957fece-fff4-4948-910a-78040919fa5d"
+  },
+  {
+   "code": "S04",
+   "trial_id": "T136",
+   "run_id": "7215c209-f404-4a5d-ab2a-71c007d848e8"
+  },
+  {
+   "code": "S05",
+   "trial_id": "T094",
+   "run_id": "7291b52c-4f4f-4e9f-818c-ab58d8c5201e"
+  },
+  {
+   "code": "S06",
+   "trial_id": "T160",
+   "run_id": "ef5ccb0d-4f2c-4a2a-88be-9027ae41a914"
+  },
+  {
+   "code": "S07",
+   "trial_id": "T177",
+   "run_id": "3bf1312d-3fe9-4e5a-bebc-e8bb25145499"
+  },
+  {
+   "code": "S08",
+   "trial_id": "T230",
+   "run_id": "da268f24-8059-4349-aba3-e453a92affd4"
+  },
+  {
+   "code": "S09",
+   "trial_id": "T103",
+   "run_id": "036ef633-5bce-4eef-b0c1-0d6812e5e434"
+  },
+  {
+   "code": "S10",
+   "trial_id": "T333",
+   "run_id": "ff8ddcd2-c895-4d46-bd3e-cb5733a1db46"
+  },
+  {
+   "code": "S11",
+   "trial_id": "T245",
+   "run_id": "1a9e01d6-8d4b-40c2-bbeb-3386267ab276"
+  },
+  {
+   "code": "S12",
+   "trial_id": "T390",
+   "run_id": "a2f1bdc5-c2e4-4a38-9a50-8a9883e49f18"
+  },
+  {
+   "code": "S13",
+   "trial_id": "T394",
+   "run_id": "cf9a4881-d2ba-4980-b33d-054444b7d766"
+  },
+  {
+   "code": "S14",
+   "trial_id": "T141",
+   "run_id": "3188887c-d970-408a-bc68-9c2d88d7df97"
+  },
+  {
+   "code": "S15",
+   "trial_id": "T053",
+   "run_id": "35dab3b2-a474-48c3-93dd-4159073aecb2"
+  },
+  {
+   "code": "S16",
+   "trial_id": "T003",
+   "run_id": "66414055-2501-4b6f-b12d-c4e24fff99e9"
+  },
+  {
+   "code": "S17",
+   "trial_id": "T176",
+   "run_id": "d6c64854-3946-4e11-9955-d7789c3d19da"
+  },
+  {
+   "code": "S18",
+   "trial_id": "T284",
+   "run_id": "e6208ba4-c794-4892-9353-617a27f636ed"
+  },
+  {
+   "code": "S19",
+   "trial_id": "T264",
+   "run_id": "4c417119-c116-4d82-a6c5-da2dae544ed4"
+  },
+  {
+   "code": "S20",
+   "trial_id": "T319",
+   "run_id": "8462650f-12cf-43df-a126-d53abbff1329"
+  },
+  {
+   "code": "S21",
+   "trial_id": "T166",
+   "run_id": "0252b157-25f3-4ed0-b573-9e9d4127e179"
+  },
+  {
+   "code": "S22",
+   "trial_id": "T423",
+   "run_id": "b2b32294-4fa3-4d80-b211-0fab39931654"
+  },
+  {
+   "code": "S23",
+   "trial_id": "T154",
+   "run_id": "6b92ebf9-f808-4764-b439-a7ab132460f5"
+  },
+  {
+   "code": "S24",
+   "trial_id": "T290",
+   "run_id": "aa8dd72a-a22e-4d37-adde-2244ee129e08"
+  },
+  {
+   "code": "S25",
+   "trial_id": "T206",
+   "run_id": "b4ada0cb-3677-4514-80eb-2bd0b952ed14"
+  },
+  {
+   "code": "S26",
+   "trial_id": "T213",
+   "run_id": "103287c6-e85c-4550-bf76-cd07f91582c2"
+  },
+  {
+   "code": "S27",
+   "trial_id": "T168",
+   "run_id": "41fcf908-715f-4222-b82b-f7a66f1fe9b7"
+  },
+  {
+   "code": "S28",
+   "trial_id": "T203",
+   "run_id": "03e2e224-e530-4e9d-b7f0-9b903427a678"
+  },
+  {
+   "code": "S29",
+   "trial_id": "T001",
+   "run_id": "ff744edb-3f19-4297-9137-fd16aaa2a0d5"
+  },
+  {
+   "code": "S30",
+   "trial_id": "T067",
+   "run_id": "d4f489b7-9221-4758-8c7e-bd0eaed95d10"
+  },
+  {
+   "code": "S31",
+   "trial_id": "T383",
+   "run_id": "aa654b87-1455-4d6c-ab49-15699dde1f5c"
+  },
+  {
+   "code": "S32",
+   "trial_id": "T328",
+   "run_id": "9e67b5f2-d667-4807-8fed-d4d150fa75ec"
+  },
+  {
+   "code": "S33",
+   "trial_id": "T014",
+   "run_id": "80a1f2dd-21d2-4028-91fe-039111bf2b6f"
+  },
+  {
+   "code": "S34",
+   "trial_id": "T033",
+   "run_id": "cdb456b0-aaed-4d18-b446-8227986b9fd5"
+  },
+  {
+   "code": "S35",
+   "trial_id": "T214",
+   "run_id": "5b01925b-a15e-40e2-bcd9-41a8e9ec4c47"
+  },
+  {
+   "code": "S36",
+   "trial_id": "T133",
+   "run_id": "3baf57a9-f881-4e5d-8cc9-9c16c4120de7"
+  },
+  {
+   "code": "S37",
+   "trial_id": "T377",
+   "run_id": "cf5bd59c-a604-4313-99d2-94753eb4c0fc"
+  },
+  {
+   "code": "S38",
+   "trial_id": "T372",
+   "run_id": "645aec01-3bc9-4725-b0c5-f7ab61daa632"
+  },
+  {
+   "code": "S39",
+   "trial_id": "T119",
+   "run_id": "86f7d40f-410f-495d-b930-85e6c8bb9476"
+  },
+  {
+   "code": "S40",
+   "trial_id": "T022",
+   "run_id": "557ac4ba-e887-433e-a68c-741db276b32b"
+  },
+  {
+   "code": "S41",
+   "trial_id": "T077",
+   "run_id": "23abfdc7-ba2a-4afb-81de-6b8423ca9ebe"
+  },
+  {
+   "code": "S42",
+   "trial_id": "T361",
+   "run_id": "f2e275e4-d601-4605-9240-af82627305c9"
+  },
+  {
+   "code": "S43",
+   "trial_id": "T416",
+   "run_id": "4caec1ec-70e1-46c0-a2e4-0bc001eee4e7"
+  },
+  {
+   "code": "S44",
+   "trial_id": "T179",
+   "run_id": "71b16fea-b744-4439-bacf-d46c600aeefb"
+  },
+  {
+   "code": "S45",
+   "trial_id": "T040",
+   "run_id": "019e206d-bb2a-4987-9f4f-2e723fe26bb8"
+  },
+  {
+   "code": "S46",
+   "trial_id": "T324",
+   "run_id": "15365ea6-09c9-4bca-86b1-e5314a0e84b0"
+  },
+  {
+   "code": "S47",
+   "trial_id": "T038",
+   "run_id": "d6a431f9-cd21-47ad-bc59-3b4bdd719c61"
+  },
+  {
+   "code": "S48",
+   "trial_id": "T261",
+   "run_id": "7df16f4a-ab42-4f24-9e66-fce9e0f00615"
+  },
+  {
+   "code": "S49",
+   "trial_id": "T109",
+   "run_id": "9204a7a1-7aba-4987-8027-5c0846fe4fa7"
+  },
+  {
+   "code": "S50",
+   "trial_id": "T293",
+   "run_id": "11d0ec4a-c356-477c-9389-2473abcd0687"
+  },
+  {
+   "code": "S51",
+   "trial_id": "T188",
+   "run_id": "df258734-9ff0-4d66-9962-8f847b070012"
+  },
+  {
+   "code": "S52",
+   "trial_id": "T276",
+   "run_id": "035d63f3-ad1e-4edf-9899-909eac5e9546"
+  },
+  {
+   "code": "S53",
+   "trial_id": "T048",
+   "run_id": "afa2d232-d3b7-46eb-838a-4e8b85055455"
+  },
+  {
+   "code": "S54",
+   "trial_id": "T096",
+   "run_id": "677c3552-60c6-436c-9c23-88502218d8ce"
+  },
+  {
+   "code": "S55",
+   "trial_id": "T337",
+   "run_id": "3d81958f-989a-4856-8ac4-43aa319c875e"
+  },
+  {
+   "code": "S56",
+   "trial_id": "T320",
+   "run_id": "2669b752-f935-4aa5-92d5-e34057fb5477"
+  },
+  {
+   "code": "S57",
+   "trial_id": "T397",
+   "run_id": "73fbedca-c99c-4fc5-a9a9-01e2104a00c4"
+  },
+  {
+   "code": "S58",
+   "trial_id": "T047",
+   "run_id": "0429df46-3762-4091-b83d-003089f5c3c4"
+  },
+  {
+   "code": "S59",
+   "trial_id": "T381",
+   "run_id": "941a1140-87db-49e1-9cdd-5789c5d976b1"
+  },
+  {
+   "code": "S60",
+   "trial_id": "T171",
+   "run_id": "12004e19-a899-49a9-ad8a-ef8694e61833"
+  },
+  {
+   "code": "S61",
+   "trial_id": "T404",
+   "run_id": "3f382b5b-a1a6-4a78-9d64-9fca8403b62a"
+  },
+  {
+   "code": "S62",
+   "trial_id": "T035",
+   "run_id": "10c834aa-2f73-4143-9068-5010eeec9789"
+  },
+  {
+   "code": "S63",
+   "trial_id": "T034",
+   "run_id": "c2e3ff2b-5d0e-4cb8-866d-7b5e9d254d6d"
+  },
+  {
+   "code": "S64",
+   "trial_id": "T065",
+   "run_id": "d530800b-8331-4a51-a4f7-333c1af22feb"
+  },
+  {
+   "code": "S65",
+   "trial_id": "T104",
+   "run_id": "463456a9-e728-4486-91f7-50d83b45a881"
+  },
+  {
+   "code": "S66",
+   "trial_id": "T343",
+   "run_id": "47ed973c-2586-4d97-955d-068b063d1c1f"
+  },
+  {
+   "code": "S67",
+   "trial_id": "T300",
+   "run_id": "422e5545-4e0a-4d16-96f7-b14690f8d891"
+  },
+  {
+   "code": "S68",
+   "trial_id": "T028",
+   "run_id": "284d0f2c-15ad-4ba8-b5fe-a7df72a484ee"
+  },
+  {
+   "code": "S69",
+   "trial_id": "T194",
+   "run_id": "ade66dc8-486c-429d-b745-8d91c79867a0"
+  },
+  {
+   "code": "S70",
+   "trial_id": "T030",
+   "run_id": "c68ee6c7-3bff-41d3-97fa-d81b9676e93a"
+  },
+  {
+   "code": "S71",
+   "trial_id": "T121",
+   "run_id": "29b9b2d2-fca7-409c-a54f-1756fe76f80d"
+  },
+  {
+   "code": "S72",
+   "trial_id": "T340",
+   "run_id": "af0f7c61-f4dc-4098-ad4e-67f220b9864f"
+  },
+  {
+   "code": "S73",
+   "trial_id": "T238",
+   "run_id": "7832181e-ffbc-4a03-95ce-fe3766a3632c"
+  },
+  {
+   "code": "S74",
+   "trial_id": "T412",
+   "run_id": "419e55c5-173a-4551-ad73-557628d3f31a"
+  },
+  {
+   "code": "S75",
+   "trial_id": "T051",
+   "run_id": "df30f516-7496-4109-b269-0ba97d9b71cf"
+  },
+  {
+   "code": "S76",
+   "trial_id": "T146",
+   "run_id": "5ee86f2d-e0b1-4501-a90e-5501a4d3e315"
+  },
+  {
+   "code": "S77",
+   "trial_id": "T297",
+   "run_id": "d58b4c09-a554-4427-8e28-2b405b891801"
+  },
+  {
+   "code": "S78",
+   "trial_id": "T302",
+   "run_id": "3165d555-d72d-4285-8167-2a9e18501169"
+  },
+  {
+   "code": "S79",
+   "trial_id": "T076",
+   "run_id": "04199171-74e7-4d96-b2fc-d142b4a72ded"
+  },
+  {
+   "code": "S80",
+   "trial_id": "T400",
+   "run_id": "06c1ffd7-c53f-4d23-b5f5-f254cee93880"
+  },
+  {
+   "code": "S81",
+   "trial_id": "T106",
+   "run_id": "19cea86a-5880-478d-b61a-0a639d41cfab"
+  },
+  {
+   "code": "S82",
+   "trial_id": "T087",
+   "run_id": "a8883e34-9aa2-4dff-866c-e9ae1c0fc023"
+  },
+  {
+   "code": "S83",
+   "trial_id": "T342",
+   "run_id": "4b6e5c6d-9453-4610-9e18-9f5d47432156"
+  },
+  {
+   "code": "S84",
+   "trial_id": "T111",
+   "run_id": "42a5d523-d8fb-47e8-9572-46123141835c"
+  },
+  {
+   "code": "S85",
+   "trial_id": "T312",
+   "run_id": "3f15ad9f-a099-4f6f-ab6d-87490effcc9b"
+  },
+  {
+   "code": "S86",
+   "trial_id": "T346",
+   "run_id": "695aaabd-afa9-487a-bd2b-e6828c26626e"
+  },
+  {
+   "code": "S87",
+   "trial_id": "T282",
+   "run_id": "b6529e20-8ee1-4cb2-b25e-f068acd7f9fa"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# Dependencies for harness.py and analysis_v0.1.py.
+# The exact package versions used on the author's machine for the 30 Nov 2026 run were not recorded.
+# The harness uses the openai v1 client interface (OpenAI(base_url=...), chat.completions.create with tools).
+openai>=1.0,<2
+openpyxl>=3.1

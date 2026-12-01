@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Indirect Prompt Injection Across English, Hausa and Nigerian Pidgin in Tool-Using Banking Agents: A Pre-Specified Pilot Evaluation (paper, data and code, v0.1)"
+version: "0.1"
+date-released: 2026-12-01
+doi: "10.5281/zenodo.24698262"
+license: CC-BY-4.0
+authors:
+  - family-names: "Yola"
+    given-names: "Mahmud Isa"
+    orcid: "https://orcid.org/0009-0003-0044-1850"
+keywords:
+  - indirect prompt injection
+  - LLM agents
+  - multilingual AI safety
+  - Hausa
+  - Nigerian Pidgin
